@@ -7,7 +7,7 @@
 
 An unsupervised multivariate time-series anomaly detection study comparing deep temporal sequence reconstruction (**LSTM Autoencoder**) against a traditional tree-based isolation baseline (**Isolation Forest**) across 28 server machines.
 
-*Developed by **Team 8**, School of Data Science, IISER Thiruvananthapuram.*
+*Developed by **Parmeshwar Singh**, School of Data Science, IISER Thiruvananthapuram.*
 
 ---
 
